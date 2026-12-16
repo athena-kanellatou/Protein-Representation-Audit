@@ -1,0 +1,8 @@
+{
+  "state": "completed_bounded_empirical_study",
+  "actual_runs": ["official DeepLoc download and filtering", "full sampled-cohort Smith-Waterman all-pairs audit", "60-protein development pilot", "development padding and label checks", "frozen ESM-2 layer 3 and 6 extraction on 398 proteins", "random and grouped held-out probe/baseline comparisons", "grouped held-out targeted and matched random readout interventions", "1000 component-bootstrap replicates", "figures and research note"],
+  "synthetic_only": ["six unit tests"],
+  "not_executed": ["intermediate forward-pass intervention", "activation patching", "independent external replication", "pretraining overlap investigation"],
+  "scope": "benign localization annotations; frozen readout geometry only; no biosecurity safeguard claim",
+  "public_repository_created": false
+}

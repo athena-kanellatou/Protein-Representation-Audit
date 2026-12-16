@@ -1,0 +1,11 @@
+test_audit_identical_components (test_study.StudyTests.test_audit_identical_components) ... ok
+test_composition (test_study.StudyTests.test_composition) ... ok
+test_conflicts_and_invalid_sequences (test_study.StudyTests.test_conflicts_and_invalid_sequences) ... ok
+test_pool_excludes_special_and_pad (test_study.StudyTests.test_pool_excludes_special_and_pad) ... ok
+test_split_leakage_fails (test_study.StudyTests.test_split_leakage_fails) ... ok
+test_targeted_zero_projection_and_matched_displacement (test_study.StudyTests.test_targeted_zero_projection_and_matched_displacement) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.036s
+
+OK

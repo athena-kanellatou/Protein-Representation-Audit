@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If using this study, cite the research note and original model and dataset references."
+title: "Protein Representations Under Controlled Evaluation"
+authors:
+  - family-names: Kanellatou
+    given-names: Athina
+    email: kanellatouathina@gmail.com
+date-released: 2026-12-16
+version: 0.1.0

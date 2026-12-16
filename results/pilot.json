@@ -1,0 +1,15 @@
+{
+  "n": 60,
+  "train": 40,
+  "dev": 20,
+  "model_parameter_count": 7840794,
+  "shape": [
+    60,
+    320
+  ],
+  "variable_features": 320,
+  "composition_dev_macro_f1": 0.696969696969697,
+  "final_dev_macro_f1": 0.696969696969697,
+  "seconds": 7.9470563919994675,
+  "max_rss_kib": 722940
+}

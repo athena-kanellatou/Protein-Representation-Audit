@@ -1,0 +1,14 @@
+{
+  "model": "facebook/esm2_t6_8M_UR50D",
+  "revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "dataset_url": "https://services.healthtech.dtu.dk/services/DeepLoc-2.0/data/Swissprot_Train_Validation_dataset.csv",
+  "dataset_sha256": "29a07b293fed2994a966b70bdcd6bacc59915b8b01fa200cb2b07d8db18384a2",
+  "seed": 2027, "min_length": 50, "max_length": 350,
+  "per_class_partition": 40, "layers": [3, 6],
+  "group_train_partitions": [0,1,2], "group_dev_partition": 3, "group_test_partition": 4,
+  "audit_min_identity": 0.30, "audit_min_coverage_each": 0.80,
+  "regularization": [0.001, 0.01, 0.1, 1, 10],
+  "batch_size": 8, "torch_threads": 4,
+  "intervention_strengths": [0, 0.25, 0.5, 1], "random_directions": 20,
+  "bootstrap_replicates": 1000
+}

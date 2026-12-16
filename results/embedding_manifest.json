@@ -1,0 +1,15 @@
+{
+  "cohort_sha256": "b860a1b24e2f3d53cb389954cf70128389595db9f3c9edf7b5db39b1b357c38f",
+  "cache_sha256": "dec1c7b1e5a9bb5a980ca5d2faf4be31ea9704a09bf5fdcad33b6ddafe591885",
+  "model": "facebook/esm2_t6_8M_UR50D",
+  "revision": "c731040fcd8d73dceaa04b0a8e6329b345b0f5df",
+  "layers": [
+    3,
+    6
+  ],
+  "parameter_count": 7840794,
+  "n": 398,
+  "seconds": 34.76371486900007,
+  "max_rss_kib": 732772,
+  "pool": "mean nonpadding nonspecial residues"
+}

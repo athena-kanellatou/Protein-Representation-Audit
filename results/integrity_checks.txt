@@ -1,0 +1,1 @@
+Prediction IDs match held-out manifest for every comparison. Recorded macro-F1 independently recomputed from saved predictions. Equal standardized per-example displacement verified for all 80 matched random interventions. No grouped split component overlap. PASS.

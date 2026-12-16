@@ -1,0 +1,2869 @@
+{
+  "rows": [
+    {
+      "strength": 0,
+      "condition": "targeted",
+      "draw": 0,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 0,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 1,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 2,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 3,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 4,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 5,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 6,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 7,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 8,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 9,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 10,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 11,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 12,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 13,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 14,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 15,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 16,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 17,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 18,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0,
+      "condition": "matched_random",
+      "draw": 19,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.0,
+      "mean_displacement_raw": 0.0
+    },
+    {
+      "strength": 0.25,
+      "condition": "targeted",
+      "draw": 0,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.026672291311049735,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.08650692503389386
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 0,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.000512326319615929,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.09637666016317356
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 1,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0021070080337119907,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.08661427785739992
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 2,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0007508144432528164,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.0880922922557694
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 3,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.002549664237513619,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163974,
+      "mean_displacement_raw": 0.08782267337122718
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 4,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0005118908206417448,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.08653644509504152
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 5,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0038823321607180036,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163974,
+      "mean_displacement_raw": 0.09247179729014968
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 6,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0007143159792758341,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.11917952731034061
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 7,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0009859872764811431,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.11598899854897152
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 8,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0007753885638388993,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.08333942193965892
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 9,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0010760873720856083,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163974,
+      "mean_displacement_raw": 0.0845459073715997
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 10,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 8.470503209376465e-05,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163974,
+      "mean_displacement_raw": 0.0899281541364789
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 11,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.001805030659055902,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.08625570175292792
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 12,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0009853867080929998,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.0876829030683847
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 13,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.00018077064232636524,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.1050532317140815
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 14,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0003383902526338637,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.0893572728005754
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 15,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.001265102504948492,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163974,
+      "mean_displacement_raw": 0.085169890545614
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 16,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0011251496757789428,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163974,
+      "mean_displacement_raw": 0.09267884339963976
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 17,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0006402203416698143,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163974,
+      "mean_displacement_raw": 0.08488914982117265
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 18,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0010241099484957494,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163974,
+      "mean_displacement_raw": 0.08370431932886797
+    },
+    {
+      "strength": 0.25,
+      "condition": "matched_random",
+      "draw": 19,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0010357061803359525,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 0.8188551711163976,
+      "mean_displacement_raw": 0.08839225513469762
+    },
+    {
+      "strength": 0.5,
+      "condition": "targeted",
+      "draw": 0,
+      "macro_f1": 0.7222222222222222,
+      "balanced_accuracy": 0.725,
+      "auroc": 0.7625,
+      "precision": [
+        0.6875,
+        0.78125
+      ],
+      "recall": [
+        0.825,
+        0.625
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          33,
+          7
+        ],
+        [
+          15,
+          25
+        ]
+      ],
+      "mean_abs_probability_change": 0.054520475867438724,
+      "flip_rate": 0.025,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.17301385006778772
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 0,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0010252047024284984,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.19275332032634712
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 1,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.004204496612396717,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.17322855571479984
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 2,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0015004320216648874,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327948,
+      "mean_displacement_raw": 0.1761845845115388
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 3,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.005112790431177637,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327948,
+      "mean_displacement_raw": 0.17564534674245436
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 4,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0010243327681290627,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327948,
+      "mean_displacement_raw": 0.17307289019008307
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 5,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.007795552838491711,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327948,
+      "mean_displacement_raw": 0.18494359458029933
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 6,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.001427548920617141,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.23835905462068124
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 7,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0019699069154155537,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.23197799709794303
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 8,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0015520391697345746,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.1666788438793178
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 9,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0021545999155049064,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.1690918147431994
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 10,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.00016942520347028347,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.1798563082729578
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 11,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.003616847158065886,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.17251140350585584
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 12,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0019728083914992795,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.1753658061367694
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 13,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.00036161018650140986,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.210106463428163
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 14,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.000676538128780603,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.1787145456011508
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 15,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0025335521635799245,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.170339781091228
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 16,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0022476041200188293,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327948,
+      "mean_displacement_raw": 0.18535768679927953
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 17,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0012795711539039932,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327948,
+      "mean_displacement_raw": 0.1697782996423453
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 18,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0020504173093999307,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327948,
+      "mean_displacement_raw": 0.16740863865773595
+    },
+    {
+      "strength": 0.5,
+      "condition": "matched_random",
+      "draw": 19,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0020691301089152164,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 1.6377103422327952,
+      "mean_displacement_raw": 0.17678451026939523
+    },
+    {
+      "strength": 1,
+      "condition": "targeted",
+      "draw": 0,
+      "macro_f1": 0.3333333333333333,
+      "balanced_accuracy": 0.5,
+      "auroc": 0.48906249999999996,
+      "precision": [
+        0.5,
+        0.0
+      ],
+      "recall": [
+        1.0,
+        0.0
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          40,
+          0
+        ],
+        [
+          40,
+          0
+        ]
+      ],
+      "mean_abs_probability_change": 0.11235825079885917,
+      "flip_rate": 0.425,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.34602770013557543
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 0,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.002052611499499952,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.38550664065269424
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 1,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.008370517445445268,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.3464571114295996
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 2,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0029960578633662525,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655895,
+      "mean_displacement_raw": 0.3523691690230776
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 3,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.010278628179983424,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655895,
+      "mean_displacement_raw": 0.35129069348490866
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 4,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0020508639012596732,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.34614578038016613
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 5,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.015711738792555476,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655895,
+      "mean_displacement_raw": 0.36988718916059865
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 6,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0028507495519518467,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.47671810924136243
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 7,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0039315011634018905,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.46395599419588607
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 8,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.003109105007844945,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.3333576877586356
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 9,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.004318842587444883,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.3381836294863988
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 10,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0003389109365611674,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655895,
+      "mean_displacement_raw": 0.3597126165459156
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 11,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.007260559002181202,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.3450228070117116
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 12,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.00395371231031675,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.3507316122735388
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 13,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0007234957123010831,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.420212926856326
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 14,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0013521050179370793,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.3574290912023016
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 15,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.005080398340476376,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655895,
+      "mean_displacement_raw": 0.340679562182456
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 16,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.004484364974137548,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655895,
+      "mean_displacement_raw": 0.37071537359855905
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 17,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.002555652547319214,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655895,
+      "mean_displacement_raw": 0.3395565992846906
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 18,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.0041095744036386385,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655895,
+      "mean_displacement_raw": 0.3348172773154719
+    },
+    {
+      "strength": 1,
+      "condition": "matched_random",
+      "draw": 19,
+      "macro_f1": 0.7234443746071653,
+      "balanced_accuracy": 0.7250000000000001,
+      "auroc": 0.7625,
+      "precision": [
+        0.6956521739130435,
+        0.7647058823529411
+      ],
+      "recall": [
+        0.8,
+        0.65
+      ],
+      "support": [
+        40,
+        40
+      ],
+      "confusion": [
+        [
+          32,
+          8
+        ],
+        [
+          14,
+          26
+        ]
+      ],
+      "mean_abs_probability_change": 0.004129082464133803,
+      "flip_rate": 0.0,
+      "mean_displacement_z": 3.2754206844655904,
+      "mean_displacement_raw": 0.35356902053879047
+    }
+  ],
+  "primary_strength": 0.5,
+  "paired_macro_f1_difference": -0.0012221523849430538,
+  "paired_ci": {
+    "low": -0.03861665556706736,
+    "high": 0.035732660152490915,
+    "draws": 1000
+  },
+  "intercept": -0.019031359398247873,
+  "coef_norm": 0.14276014929780803
+}

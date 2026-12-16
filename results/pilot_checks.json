@@ -1,0 +1,13 @@
+{
+  "padding_invariance_max_abs_difference": {
+    "3": 0.0,
+    "6": 0.0
+  },
+  "tolerance": 0.0001,
+  "dev_label_checks": "passed",
+  "dev_class_counts": {
+    "0": 40,
+    "1": 40
+  },
+  "interpretation": "Pilot tied composition; features vary, residue masks count correctly, label checks pass, and batching/padding is invariant within tolerance. Small development pilot not used to change protocol."
+}

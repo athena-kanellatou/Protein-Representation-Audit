@@ -1,0 +1,116 @@
+{
+  "source_rows": 28303,
+  "invalid_labels": 0,
+  "not_exclusive_target": 18259,
+  "noncanonical": 15,
+  "length": 6958,
+  "invalid_id_partition": 0,
+  "conflicting_sequences": 0,
+  "duplicate_cross_partition": 0,
+  "duplicate_same_partition": 0,
+  "duplicate_accession": 0,
+  "eligible": 3071,
+  "sampled": 400,
+  "cross_partition_audit_excluded": 2,
+  "retained": 398,
+  "audit_edges": 30,
+  "audit_groups_retained": 373,
+  "random_cross_split_components": 13,
+  "seconds": 146.10219655499986,
+  "splits": {
+    "grouped_split": {
+      "dev": {
+        "n": 80,
+        "groups": 76,
+        "labels": {
+          "0": 40,
+          "1": 40
+        },
+        "mean_length": 227.0,
+        "kingdoms": {
+          "Metazoa": 39,
+          "Fungi": 20,
+          "Viridiplantae": 18,
+          "Other": 3
+        }
+      },
+      "test": {
+        "n": 80,
+        "groups": 72,
+        "labels": {
+          "0": 40,
+          "1": 40
+        },
+        "mean_length": 223.8375,
+        "kingdoms": {
+          "Metazoa": 50,
+          "Viridiplantae": 18,
+          "Fungi": 11,
+          "Other": 1
+        }
+      },
+      "train": {
+        "n": 238,
+        "groups": 225,
+        "labels": {
+          "0": 120,
+          "1": 118
+        },
+        "mean_length": 225.89915966386553,
+        "kingdoms": {
+          "Metazoa": 129,
+          "Fungi": 61,
+          "Viridiplantae": 42,
+          "Other": 6
+        }
+      }
+    },
+    "random_split": {
+      "dev": {
+        "n": 80,
+        "groups": 80,
+        "labels": {
+          "0": 40,
+          "1": 40
+        },
+        "mean_length": 228.3625,
+        "kingdoms": {
+          "Metazoa": 40,
+          "Fungi": 19,
+          "Viridiplantae": 17,
+          "Other": 4
+        }
+      },
+      "test": {
+        "n": 80,
+        "groups": 80,
+        "labels": {
+          "0": 40,
+          "1": 40
+        },
+        "mean_length": 225.3875,
+        "kingdoms": {
+          "Metazoa": 40,
+          "Fungi": 23,
+          "Viridiplantae": 12,
+          "Other": 5
+        }
+      },
+      "train": {
+        "n": 238,
+        "groups": 229,
+        "labels": {
+          "0": 120,
+          "1": 118
+        },
+        "mean_length": 224.92016806722688,
+        "kingdoms": {
+          "Metazoa": 138,
+          "Fungi": 50,
+          "Viridiplantae": 49,
+          "Other": 1
+        }
+      }
+    }
+  }
+}
